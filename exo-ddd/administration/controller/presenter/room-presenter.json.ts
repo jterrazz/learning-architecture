@@ -10,9 +10,9 @@ export class RoomPresenterJson {
     format() {
         return this.r.map(r => {
             return {
-                floor: r.floor.floor,
-                price: r.price,
-                number: r.number,
+                floor: r.floor.number,
+                price: r.price.value,
+                number: r.number.value,
             }
         })
     }

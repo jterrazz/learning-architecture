@@ -1,5 +1,5 @@
 
-import { HostelRepository } from "../port"
+import { ForModifyingRoom } from "../port"
 
 export type UpdateRoomPrice = (basePrice: number) => Promise<void>
 
@@ -10,7 +10,7 @@ enum FloorNumber {
     Three = 3,
 }
 
-export const updateRoomPriceFactory = (repository: HostelRepository) => async (basePrice: number) => {
+export const updateRoomPriceFactory = (repository: ForModifyingRoom) => async (basePrice: number) => {
     if (basePrice < 0) {
         throw new Error('Amount cannot be negative number')
     }
